@@ -1,0 +1,255 @@
+%% start of file `new.tex'.
+%% Copyright 2006-2012 Xavier Danaux (xdanaux@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[11pt,a4paper,roman]{moderncv}   % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+\usepackage[T2A]{fontenc}			% кодировка
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}			% кодировка исходного текста
+\usepackage[english, russian]{babel}	% локализация и переносы
+%\usepackage{cm-super} % support for T2A encoding
+
+% moderncv themes
+\moderncvstyle{classic}                        % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue}                          % color options 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+%\renewcommand{\familydefault}{\rmdefault}    % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                             % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% character encoding
+%\usepackage[utf8]{inputenc}                  % if you are not using xelatex ou lualatex, replace by the encoding you are using
+%\usepackage{CJKutf8}                         % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
+
+% adjust the page margins
+\usepackage[scale=0.75]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}           % if you want to change the width of the column with the dates
+%\setlength{\makecvtitlenamewidth}{10cm}      % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+% personal data
+\firstname{Орехов}
+\familyname{Борис Валерьевич}
+
+\title{Curriculum Vitæ}               % optional, remove the line if not wanted
+%\address{Address}    % optional, remove the line if not wanted
+\mobile{+7~(916)~526~0951}                     % optional, remove the line if not wanted
+%\phone{+2~(345)~678~901}                      % optional, remove the line if not wanted
+%\fax{+3~(456)~789~012}                        % optional, remove the line if not wanted
+\email{nevmenandr@gmail.com}                          % optional, remove the line if not wanted
+\homepage{nevmenandr.github.io}                % optional, remove the line if not wanted
+%\extrainfo{additional information}            % optional, remove the line if not wanted
+%\photo[110pt][0.01pt]{picture.jpg}                  % '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file; optional, remove the line if not wanted
+%\quote{Some quote (optional)}                 % optional, remove the line if not wanted
+
+% to show numerical labels in the bibliography (default is to show no labels); only useful if you make citations in your resume
+%\makeatletter
+%\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}
+%\makeatother
+
+% bibliography with mutiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+	%\begin{CJK*}{UTF8}{gbsn}                     % to typeset your resume in Chinese using CJK
+	%-----       resume       ---------------------------------------------------------
+	\makecvtitle
+	\section{Опыт работы}
+	\cventry{2013--наст. вр.}{Национальный исследовательский университет <<Высшая школа экономики>>, доцент}{}{Москва}{}{}{}
+	\cventry{2022--наст. вр.}{Институт русской литературы (Пушкинский Дом) РАН, ст.~научный сотрудник}{}{Санкт-Петербург}{}{}{}
+	\cventry{2011--2014}{Лаборатория компьютерной филологии Башкирского государственного университета}{}{Уфа}{}{}{}
+	\cventry{2006--2011}{Башкирский государственный педагогический университет им.~Акмуллы, ст.~преп.}{}{Уфа}{}{}{}
+	\cventry{2003--2008}{Восточный институт экономики, гуманитарных наук, управления и права, асс.}{}{Уфа}{}{}{}
+	
+	\section{Приглашенный исследователь/лектор}
+	\cventry{2019--2020}{Санкт-Петербургский государственный университет, научный сотрудник}{}{}{}{}{}
+	\cventry{2020}{Европейский университет в Санкт-Петербурге, лектор}{}{}{}{}{}
+	\cventry{2014}{Университет Ниццы, исследователь}{}{Франция}{}{}{}
+	\cventry{2012}{Российская академия народного хозяйства и государственной службы при~Президенте Российской Федерации, исследователь}{}{Москва}{}{}{}
+	\cventry{2010}{Университет Осло, исследователь}{}{Норвегия}{}{}{}
+	
+	\section{Образование}
+	\cventry{2008}{Кандидат филологических наук}{}{Воронежский государственный университет}{}{}{}
+	\cvlistitem {\textbf{Диссертация:} <<\textit{Принципы организации мотивной структуры в~лирике Ф.",И.",Тютчева}>> (10.01.01), науч. рук. \textbf{П.",Н.",Толстогузов} }
+	\cventry{2003--2005}{магистратура Башкирского государственного университета}{}{Уфа}{}{}{}
+	\cventry{1999--2003}{бакалавриат Башкирского государственного университета}{}{Уфа}{}{}{}
+	
+	\section{Гранты (руководитель и участник)}
+	
+	\subsection{В роли руководителя}
+	\cventry{2023--2024}{РНФ, проект №~23-28-01201}{Множественный и повторный поэтический перевод в России: лингвостатистический и количественный подход}{конкурс 2022 г., малые группы}{руководитель}{}
+	
+	\subsection{В роли участника}
+	\cventry{2025--2027}{РНФ, проект №~25-18-00610}{Русская поэзия в романском мире: перевод, рецепция, стихосложение}{конкурс 2022 г., малые группы}{рук. В.~С.~Полилова}{}
+	\cventry{2017--2019}{РФФИ, проект №~17-29-09154}{Динамика языковой системы: корпусное исследование синхронной вариативности и диахронических изменений}{рук. Г.~И.~Кустова}{}{}
+	\cventry{2017--2019}{РФФИ, проект №~17-06-00184}{Комплексное лексико-типологическое исследование поля падения и смежных концептов}{рук. Е.~В.~Рахилина}{}{}
+	\cventry{2015--2017}{РФФИ, проект №~15-06-99523}{Семантическая публикация полного собрания сочинений Л.~Н.~Толстого}{рук. А.~А.~Бонч-Осмоловская}{}{}
+	\cventry{2014--2016}{РФФИ, проект №~14-06-00343}{Научно-информационный портал по признаковой лексике}{рук. Е.~В.~Рахилина}{}{}
+	\cventry{2008--2010}{РГНФ, проект №~08-04-12104в}{Параллельный корпус переводов «Слова о полку Игореве»}{рук. Е.~А.~Слободян}{}{}
+	
+	\section{Журналы}
+	
+	\cventry{2024--наст. вр.}{Главн. ред.}{}{«Цифровые гуманитарные исследования»}{}{}
+	\cventry{2021--наст. вр.}{Член ред. коллегии}{}{«Квантитативная филология»}{}{}
+	
+	\cventry{2013--2020}{Главн. ред.}{}{«Назировский архив»}{}{}
+	\cventry{2009--2018}{Ответ. сек.}{}{«Диалог. Карнавал. Хронотоп»}{}{}
+	\cventry{2008--2013}{Член ред. совета}{}{«Гуманитарные исследования в~Восточной Сибири и~на~Дальнем Востоке»}{}{}
+	
+\section{Цифровые продукты и корпуса}
+
+\cvlistitem{\textbf{Национальный корпус русского языка} (подготовка текстов для подкорпусов): \href{https://ruscorpora.ru/}{https://ruscorpora.ru/}}
+\cvlistitem{\hspace*{1em}--- Корпус социальных сетей: \href{https://ruscorpora.ru/s/oYg7L}{https://ruscorpora.ru/s/oYg7L} (подготовка текстов, >160 млн словоупотреблений)}
+\cvlistitem{\hspace*{1em}--- Газетный корпус (центральные СМИ): \href{https://ruscorpora.ru/s/pgwWp}{https://ruscorpora.ru/s/pgwWp} (подготовка текстов, ~1 млрд словоупотреблений)}
+\cvlistitem{\hspace*{1em}--- Акцентологический корпус: \href{https://ruscorpora.ru/s/pgj7y}{https://ruscorpora.ru/s/pgj7y} (подготовка текстов подкорпуса наивной поэзии, автоматическая акцентуация)}
+\cvlistitem{\textbf{91-й том: указатель к Толстому}. URL: \href{http://index.tolstoy.ru/}{http://index.tolstoy.ru/}}
+\cvlistitem{\textbf{Параллельный корпус переводов «Слова о полку Игореве»}. URL: \href{http://nevmenandr.net/slovo/}{http://nevmenandr.net/slovo/}}
+\cvlistitem{\textbf{Башкирский поэтический корпус}. URL: \href{http://web-corpora.net/bashcorpus/}{http://web-corpora.net/bashcorpus/}}
+\cvlistitem{\textbf{Языки России в Интернете}. URL: \href{http://web-corpora.net/minorlangs/}{http://web-corpora.net/minorlangs/}}
+\cvlistitem{\textbf{Фольклорный архив Башкирского государственного университета}. URL: \href{http://nevmenandr.net/pages/bashfolk.php}{http://nevmenandr.net/pages/bashfolk.php}}
+\cvlistitem{\textbf{Тютчевиана: жизнь и творчество Ф. И. Тютчева}. URL: \href{http://www.ruthenia.ru/tiutcheviana/}{http://www.ruthenia.ru/tiutcheviana/}}
+\cvlistitem{\textbf{Greek Drama Corpus}. URL: \href{https://dracor.org/greek}{https://dracor.org/greek}}
+	
+	\section{Датасеты и открытые данные}
+	
+	\subsection{Стилеметрия и атрибуция}
+	\cvlistitem{Орехов~Б. Русский стилеметрический датасет : [набор данных] / Б.~Орехов. — Версия 1.0. — Zenodo, 2026. — DOI: \href{https://doi.org/10.5281/zenodo.20701309}{10.5281/zenodo.20701309}}
+	\cvlistitem{Orekhov~B.V., Vasilenko~A. Quantitative Authorship Attribution and the Bakhtin Circle: the Problem of Authorship in Intellectual Communities (stylometry data) // OSF, 2025. DOI: \href{https://doi.org/10.17605/OSF.IO/R9WBZ}{10.17605/OSF.IO/R9WBZ}}
+	\cvlistitem{Orekhov~B.V., Skorinkin~D. Keyness Measures in Russian 19th Century Literature // OSF, 2024. DOI: \href{https://doi.org/10.17605/OSF.IO/5VAPC}{10.17605/OSF.IO/5VAPC}}
+	\cvlistitem{Orekhov~B.V. Stylometry data for the Rowling case // OSF, 2024. \href{https://osf.io/4yrgc/}{https://osf.io/4yrgc/}}
+	\cvlistitem{Orekhov~B.V. Delta for Tang Poets // OSF, 2024. \href{https://osf.io/j4fn3/}{https://osf.io/j4fn3/}}
+	\cvlistitem{Орехов~Б. Стилеметрические данные «Тихого Дона» и современной ему прозы // Репозиторий открытых данных по русской литературе и фольклору, 2020. DOI: \href{https://doi.org/10.31860/openlit-2020.05-R001}{10.31860/openlit-2020.05-R001}}
+	
+	\subsection{Геоданные и пространство в литературе}
+	\cvlistitem{Orekhov~B.V., Skorinkin~D. Geocoding of Russian Prose of the 19th Century // OSF, 2024. DOI: \href{https://doi.org/10.17605/OSF.IO/CAVU9}{10.17605/OSF.IO/CAVU9}}
+	\cvlistitem{Орехов~Б. Маршрут путешествия в поэме И.~П.~Мятлева «Сенсации и замечания госпожи Курдюковой за границею, дан л'этранже» // Репозиторий открытых данных по русской литературе и фольклору, 2024. DOI: \href{https://doi.org/10.31860/openlit-2023.4-G003}{10.31860/openlit-2023.4-G003}}
+	
+	\subsection{Корпусные и лексические данные}
+	\cvlistitem{Orekhov~B. Russian-20th-Century-Bigrams (Revision 8ef57d3) // Hugging Face, 2025. DOI: \href{https://doi.org/10.57967/hf/5987}{10.57967/hf/5987}}
+	\cvlistitem{Orekhov~B. Russian-Old-Orthography-Ocr (Revision 6f60636) // Hugging Face, 2024. DOI: \href{https://doi.org/10.57967/hf/3280}{10.57967/hf/3280}}
+	
+	\subsection{Литературные и исторические данные}
+	\cvlistitem{Orekhov~B. Набор данных «Назировского архива» // Zenodo, 2024. DOI: \href{https://doi.org/10.5281/zenodo.11323196}{10.5281/zenodo.11323196}}
+	\cvlistitem{Orekhov~B. Distribution of specializations in incoming master's students in digital methods in the humanities in HSE University // Hugging Face, 2024. DOI: \href{https://doi.org/10.57967/hf/2313}{10.57967/hf/2313}}
+	\cvlistitem{Бакиров~Р., Орехов~Б. Русско-европейские литературные связи XVIII века // Репозиторий открытых данных по русской литературе и фольклору, 2023. DOI: \href{https://doi.org/10.31860/openlit-2023.4-B003}{10.31860/openlit-2023.4-B003}}
+	\cvlistitem{Орехов~Б. Словарь русских писателей XVIII века: сеть персоналий // Репозиторий открытых данных по русской литературе и фольклору, 2022. DOI: \href{https://doi.org/10.31860/openlit-2022.1-B002}{10.31860/openlit-2022.1-B002}}
+	\cvlistitem{Орехов~Б., Успенский~П., Файнберг~В. «Камер-фурьерский журнал» В. Ходасевича // Репозиторий открытых данных по русской литературе и фольклору, 2020. DOI: \href{https://doi.org/10.31860/openlit-2020.05-B001}{10.31860/openlit-2020.05-B001}}
+	
+	\subsection{Данные по поэзии и стиховедению}
+	\cvlistitem{Orekhov~B. German Generated Poetic Texts // Zenodo, 2022. DOI: \href{https://doi.org/10.5281/zenodo.7114238}{10.5281/zenodo.7114238}}
+	\cvlistitem{Orekhov~B. accentual-syllabic-verse-in-russian-prose (Revision 489fea1) // Hugging Face, 2024. DOI: \href{https://doi.org/10.57967/hf/2438}{10.57967/hf/2438}}
+	
+	\section{Читаемые курсы}
+	\cvlistitem{Дигитализация гуманитарного знания }
+	\cvlistitem{Цифровые гуманитарные науки}
+	\cvlistitem{Формальный анализ стиха}
+	\cvlistitem{Программирование (язык Python)}
+	\cvlistitem{Русская литература и Digital Humanities }
+	\cvlistitem{«Гомер глазами филолога»: online-курс, \\\href{https://openedu.ru/course/hse/GOMER/}{https://openedu.ru/course/hse/GOMER/}}
+	
+	\section{Научные интересы}
+	
+	\cvlistitem {корпусная лингвистика}
+	\cvlistitem {цифровые методы в гуманитарных науках}
+	\cvlistitem {историческая поэтика}
+	\cvlistitem {стиховедение}
+	\cvlistitem {теоретическая социология}
+	\cvlistitem {искусственный интеллект}
+	
+	\section{Популяризация науки}
+	
+	\cvlistitem{\textbf{Демонаж красноречия:} \href{https://t.me/schonenrede}{https://t.me/schonenrede}}
+	\cvlistitem{\textbf{ПостНаука:} \href{https://postnauka.ru/themes/orehovb}{https://postnauka.ru/themes/orehovb}}
+	\cvlistitem{\textbf{Подкаст <<Лига Айвы>>:} \href{https://universitates.ru/}{https://universitates.ru/}}
+	\cvlistitem{\textbf{Системный Блокъ:} \href{https://sysblok.ru/author/b\_orekhov/}{https://sysblok.ru/author/b\_orekhov/}}
+	\cvlistitem{\textbf{Хабр:} \href{https://habr.com/ru/users/nevmenandr/posts/}{https://habr.com/ru/users/nevmenandr/posts/}}
+	
+	\section{Навыки}
+	\cvlistitem {\textbf{Языки программирования} \\ Python, Perl, PHP, R}
+	\cvlistitem {\textbf{Типографика} \\ \LaTeX, создание шрифтов }
+	
+	\section{Языки}
+	\cvlistitem {\textbf{Английский}}
+	\cvlistitem {\textbf{Французский}}
+	\cvlistitem {\textbf{Польский}}
+	\cvlistitem {\textbf{Сербский}}
+	
+	\section{Членство в профессиональных ассоциациях}
+	\cvlistitem{Ассоциация преподавателей и исследователей в области фундаментальной и прикладной лингвистики}
+	
+	\section{Ссылки}
+	
+	\cvlistitem{\textbf{GitHub:} \href{https://github.com/nevmenandr/}{https://github.com/nevmenandr/}}
+	\cvlistitem{\textbf{Academia:} \href{https://hse-ru.academia.edu/BorisOrekhov}{https://hse-ru.academia.edu/BorisOrekhov}}
+	\cvlistitem{\textbf{ORCID:} 0000-0002-9099-0436}
+	\cvlistitem{\textbf{РИНЦ:} \href{https://elibrary.ru/author_profile.asp?authorid=199930}{https://elibrary.ru/author\_profile.asp?authorid=199930}}
+	
+	\section{Экспертная деятельность: оппонирование диссертаций}
+	\cvlistitem{Член Комитета на защите диссертации И.~В.~Саркисова «Метрические закономерности тайской и бирманской поэзии» (НИУ ВШЭ).}
+	\cvlistitem{Официальный оппонент на защите диссертации О.~А.~Некоз «Поэтический мир Анны Ахматовой переходного периода: книга “Тростник”».}
+	\cvlistitem{Член Комитета на защите диссертации А.~Ю.~Хоменко «Лингвистическое моделирование как инструмент атрибуции текста» (НИУ ВШЭ).}
+	\cvlistitem{Член Комитета на защите диссертации Д.~А.~Скоринкина «Семантическая разметка художественных текстов для количественных исследований в филологии (на примере романа «Война и мир» Л. Н. Толстого)» (НИУ ВШЭ).}
+	\cvlistitem{Член Комитета на защите диссертации Д.~А.~Алексеевского «Методы автоматического выделения тезаурусных отношений на основе словарных толкований» (НИУ ВШЭ).}
+	\cvlistitem{Официальный оппонент на защите диссертации Р.~О.~Зиянгирова «Конкорданс произведений С. Т. Аксакова: актуальные контексты изучения».}
+	\cvlistitem{Официальный оппонент на защите диссертации Л.~Ю.~Ковригиной «Негауссовое моделирование лексико-статистической структуры вариативности текста (на примере «Сказания о Мамаевом побоище»)».}
+	
+	\section{Избранные публикации}
+	\subsection{Книги}
+	\cvlistitem{Орехов~Б.~В. Электронная лира. Как и зачем искусственный интеллект пишет стихи? / Б.~В. Орехов. — СПб.: Издательство Европейского университета в Санкт-Петербурге, 2026. — 260~с.}
+	\cvlistitem{Орехов~Б.~В. Башкирский стих XX века. Корпусное исследование / Б.~В.~Орехов. — СПб.: Алетейя, 2019. — 344~с.}
+	
+	\subsection{Англоязычные статьи по цифровой тематике}
+	\cvlistitem{ Skorinkin D., Orekhov B. The Outward Turn. Geocoding the Expansion of Fictional Space in Russian 19th-Century Literature // Journal of Computational Literary Studies. — 2025. — Vol. 4. — Issue 1. DOI: 10.48694/jcls.4228}
+	\cvlistitem{  Skorinkin D., Orekhov B. Hacking stylometry with multiple voices: Imaginary writers can override authorial signal in Delta // Digital Scholarship in the Humanities. — 2023. DOI: 10.1093/llc/fqad012.}
+	\cvlistitem{ Orekhov B. Bashkir Verse from the Turkic Perspective // Studia Metrica et Poetica. — 2021. — Vol. 8 No. 2. — P. 32—44. DOI: 10.12697/smp.2021.8.2.02}
+	\cvlistitem{ Orekhov B. “Volume 91”: An electronic index to the complete works of Leo Tolstoy // Journal of Siberian Federal University. Humanities and social sciences. — 2020. — N 12. — P. 2049—2055. DOI: 10.17516/1997-1370-0703}
+	\cvlistitem{ Orekhov B., Fischer F. Neural reading. Insights from the analysis of poetry generated by artificial neural networks // Orbis Litterarum. — 2020. — Vol. 75. — Number 5. — P. 230—246. DOI: 10.1111/oli.12274}
+	\cvlistitem{ Orekhov B., Krylova I., Popov I., Stepanova E., Zaydelman L. Russian Minority Languages on the Web: Descriptive Statistics // Компьютерная лингвистика и интеллектуальные технологии: По материалам ежегодной Международной конференции «Диалог» (Москва, 1—4 июня 2016 г.). Вып. 15 (22). — М.: Изд-во РГГУ, 2016. — С. 452—461.}
+	
+	\subsection{Препринты}
+	\cvlistitem{Orekhov~B. You shall know a piece by the company it keeps. Chess plays as a data for word2vec models // ArXiv [Cs.CL], 2024. \href{https://arxiv.org/abs/2407.19600}{arXiv:2407.19600}}
+	\cvlistitem{Orekhov~B. Does Burrows' Delta really confirm that Rowling and Galbraith are the same author? // ArXiv [Cs.CL], 2024. \href{https://arxiv.org/abs/2407.10301}{arXiv:2407.10301}}
+	\cvlistitem{Orekhov~B. How does Burrows' Delta work on medieval Chinese poetic texts? // ArXiv [Cs.CL], 2024. \href{https://arxiv.org/abs/2407.08099}{arXiv:2407.08099}}
+	\cvlistitem{Orekhov~B. Identifying the Style by a Qualified Reader on a Short Fragment of Generated Poetry // ArXiv [Cs.CL], 2023. \href{http://arxiv.org/abs/2306.02771}{arXiv:2306.02771}}
+	
+	\subsection{Стиховедение}
+	\cvlistitem{Орехов Б. В. История стиховедения и формализм // Слово.ру: балтийский акцент. — 2024. — Т. 15. — № 4. — С. 147–157. DOI: 10.5922/2225-5346-2024-4-10}
+	\cvlistitem{ Орехов Б. В. Метрическое и лексическое разнообразие в стихах А. А. Вознесенского // Труды Института русского языка им. В. В. Виноградова. — 2022. — № 3. — С. 50—58. DOI: 10.31912/pvrli-2022.3.4}
+	\cvlistitem{ Орехов Б. В. Случайные метры в русской прозе XIX века // Вещество поэзии: К 70-летию Юрия Борисовича Орлицкого: Сборник научных статей. — М.: РГГУ, 2022. — С. 24—30.}
+	\cvlistitem{ Орехов Б. В. Силлабо-тонический стих А. Башлачёва // Русская рок-поэзия: текст и контекст : сборник научных трудов. Вып. 21 / Уральский государственный педагогический университет. — Екатеринбург: [б. и.]; Тверь: [б. и.], 2021. — С. 127—136.}
+	\cvlistitem{ Орехов Б. В. Микродиахрония стиховедческих параметров у русских поэтов // ВАПросы языкознания: Мегасборник наностатей. Сб. ст. к юбилею В. А. Плунгяна / Ред. А. А. Кибрик, Кс. П. Семёнова, Д. В. Сичинава, С. Г. Татевосов, А. Ю. Урманчиева. — М.: «Буки Веди», 2020. — С. 161—164.}
+	\cvlistitem{ Орехов Б. В. Метрика узбекских переводов русской силлабо-тоники // Российская тюркология. — 2019. — № 3—4. — С. 74—84.}
+	\cvlistitem{ Орехов Б. В. Почему ошибался Жуковский: о внутритекстовых причинах метрических сбоев в «Одиссее» // М. Л. Гаспарову — стиховеду. In Memoriam. / Сост. Акимова М. В., Тарлинская М. Г. — М.: Языки славянской культуры, 2017. — С. 73—89.}
+	
+	\subsection{Стилеметрия и атрибуция}
+	\cvlistitem{ Орехов Б. В., Василенко А. Г. Количественная атрибуция и «бахтинский круг»: проблема авторства в интеллектуальных сообществах // Новый филологический вестник. — 2026. — № 1. — С. 40–55. DOI: 10.54770/20729316-2026-1-40}
+	\cvlistitem{ Орехов Б. В. Текст и перевод Владимира Набокова через призму стилеметрии // Новый филологический вестник. — 2021. — № 3. — С. 200—213.}
+	\cvlistitem{ Орехов Б. В. «Илиада» Е.И. Кострова и «Илиада» А. И. Любжина: стилеметрический аспект // Аристей. — 2020. — Т. XXI. — С. 282—296.}
+	\cvlistitem{ Великанова Н. П., Орехов Б. В. Цифровая текстология: атрибуция текста на примере романа М. А. Шолохова «Тихий Дон» // Мир Шолохова. Научно-просветительский общенациональный журнал. — 2019. — № 1. — С. 70—82.}
+	
+	\subsection{Корпусная лингвистика}
+	\cvlistitem{Савчук С. О., Архангельский Т. А., Бонч-Осмоловская А. А., Донина О. В., Кузнецова Ю. Н., Ляшевская О. Н., Орехов Б. В., Подрядчикова М. В. Национальный корпус русского языка 2.0: новые возможности и перспективы развития // Вопросы языкознания. — 2024. — № 2. — С. 7–34. DOI: 10.31857/0373-658X.2024.2.7-34}
+	\cvlistitem{Орехов Б. В. Язык Л. Н. Толстого: корпусный подход и интроспекция // Труды Института русского языка им. В. В. Виноградова. — 2024. — № 1. — С. 67–73. DOI: 10.31912/pvrli-2024.1.7}
+	\cvlistitem{ Орехов Б. В. Специфические слова и выражения русских классиков XIX века: опыт контрастивного корпусного исследования // Ученые записки Петрозаводского государственного университета. — 2019. — № 5 (182). — С. 70—75. DOI: 10.15393/uchz.art.2019.354}
+	\cvlistitem{ Орехов Б. В. Еще раз об исследовательском потенциале поэтического корпуса: метр, лексика, формула // Труды Института русского языка им. В. В. Виноградова. — 2015. — Вып. 6. — С. 449—463.}
+	\cvlistitem{ Бонч-Осмоловская А. А., Орехов Б. В. Корпусно-статистические подходы к наивной поэзии // Корпусный анализ русского стиха: Сборник научных статей. Вып. 2 / Отв ред. В. А. Плунгян, Л. Л. Шестакова. — М: Издательский центр «Азбуковник», 2014. — С. 20—36.}
+	\cvlistitem{ Орехов Б. В. «Проблеск» Ф. И. Тютчева в ретроспективе Корпуса. Очерк корпусной поэтики // Корпусный анализ русского стиха: Сборник научных статей. Вып. 2 / Отв ред. В. А. Плунгян, Л. Л. Шестакова. — М: Издательский центр «Азбуковник», 2014. — С. 305—319.}
+	
+	\subsection{История литературы}
+	\cvlistitem{Орехов Б. В. Айзек Азимов и Лев Толстой: история, математика и другие параллели в осмыслении прошлого и будущего // Русская филология. Ученые записки Смоленского государственного университета: межвузовский сборник научных статей. Вып. 24 / отв. ред., предисл. О. А. Новикова, М. А. Короткова. — Смоленск: СмолГУ, 2024. — С. 245–251.}
+	\cvlistitem{ Орехов Б. В. Сюжетная цитата из Набокова в «Хищных вещах века» // Назировский архив. — 2020. — № 3. — С. 396—403.}
+	\cvlistitem{ Орехов Б. В. Развивая сравнительную историю фабул // Назировский архив. — 2020. — № 4. — С. 505—512.}
+	\cvlistitem{ Орехов Б. В. Перевод «Слова о полку Игореве» Н. И. Язвицкого: генетические связи и стилевые особенности // Зборник Матице српске за славистику. — 2017. — № 92. — С. 331—339.}
+	\cvlistitem{ Орехов Б. В. Недостоверность мистификации: Придумал ли Виктор Ерофеев канадскую литературу? // Могут ли тексты лгать? К проблеме работы с недостоверными источниками. Материалы Четвертых Лотмановских дней в Таллинском университете / Редактор-сост. Т. Д. Кузовкина. — Таллинн: Издательство ТЛУ, 2014. — С. 247—257.}
+	\cvlistitem{ Орехов Б. В. Мифопоэтика «Мистера Твистера»: между детской литературой и политической дидактикой // Новый филологический вестник. — 2012. — № 3 (22). — С. 87—95.}
+	\cvlistitem{ Орехов Б. В. Жанр «Поэтического искусства» Буало как системное и внесистемное явление // Историческая поэтика жанра: сборник научных трудов / науч. ред. и сост. Л. Н. Капуцына; Дальневосточ. гос. соц.-гум. акад. — Вып. 3. — Биробиджан: ГОУВПО «ДВГСГА», 2009. — С. 87—95.}
+	\cvlistitem{ Орехов Б. В. Суд Божий над философом // Croatica et Slavica Iadertina. — 2008. — 4. — S. 523—530.}
+	\cvlistitem{ Орехов Б. В. ‘Поминки’ Тютчева: реконструкция контекста // Russian Literature. — 2008. — LXIV (II). — P. 215—227.}
+	\cvlistitem{ Орехов Б. В. Об одном случае актуализации внутренней формы у Ф. И. Тютчева // Слово в истории и функционировании: Межвузовский научный сборник. — Уфа: РИО БГУ, 2003. — С. 115—117.}
+	
+\end{document}
